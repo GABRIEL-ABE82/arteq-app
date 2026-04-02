@@ -1,0 +1,14 @@
+<svg width="300" height="80" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80">
+  <!-- Background -->
+  <rect width="300" height="80" fill="transparent"/>
+  
+  <!-- Logo icon - Swoosh/Leaf design -->
+  <path d="M 20 25 Q 35 15, 45 30 Q 40 35, 25 40 Q 15 35, 20 25 Z" fill="#00205B"/>
+  <path d="M 22 40 Q 32 35, 42 45 Q 38 52, 20 50 Q 15 45, 22 40 Z" fill="#00205B" opacity="0.7"/>
+  
+  <!-- ARTEQ Text -->
+  <text x="55" y="50" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#00205B">ARTEQ</text>
+  
+  <!-- Bottom line -->
+  <line x1="0" y1="75" x2="300" y2="75" stroke="#00205B" stroke-width="3"/>
+</svg>
